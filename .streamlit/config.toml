@@ -1,0 +1,14 @@
+# settings for running the demo locally
+[browser]
+gatherUsageStats = false
+
+[server]
+headless = true
+address = "localhost"
+
+[client]
+toolbarMode = "minimal"
+
+[theme]
+base = "dark"
+primaryColor = "#2a78d6"
