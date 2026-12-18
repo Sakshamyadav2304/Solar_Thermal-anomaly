@@ -1,0 +1,23 @@
+# Raw dataset and trained weights stay off GitHub
+data/raw/
+data/processed/
+runs/
+*.pt
+*.onnx
+*.zip
+kaggle_out*/
+
+# Documents stay off GitHub
+*.pdf
+*.docx
+
+# Python, environment, and OS caches
+__pycache__/
+.venv/
+venv/
+.ipynb_checkpoints/
+.vscode/
+.DS_Store
+Thumbs.db
+~$*
+*.log
