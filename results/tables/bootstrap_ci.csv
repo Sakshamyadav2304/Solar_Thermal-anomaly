@@ -1,0 +1,13 @@
+task,model,n_resamples,metric,mean,ci_low,ci_high,ci_95
+binary,legacy_xception,5000,macro_f1,0.9522,0.9451,0.9589,"[0.9451, 0.9589]"
+binary,legacy_xception,5000,accuracy,0.9522,0.9451,0.9589,"[0.9451, 0.9589]"
+binary,efficientnet_b0,5000,macro_f1,0.9508,0.9438,0.9573,"[0.9438, 0.9573]"
+binary,efficientnet_b0,5000,accuracy,0.9508,0.9438,0.9573,"[0.9438, 0.9573]"
+binary,densenet121,5000,macro_f1,0.9489,0.9418,0.9556,"[0.9418, 0.9556]"
+binary,densenet121,5000,accuracy,0.9489,0.9418,0.9557,"[0.9418, 0.9557]"
+multi,efficientnet_b0,5000,macro_f1,0.6857,0.6629,0.7083,"[0.6629, 0.7083]"
+multi,efficientnet_b0,5000,accuracy,0.793,0.7803,0.8056,"[0.7803, 0.8056]"
+multi,legacy_xception,5000,macro_f1,0.6746,0.6509,0.6983,"[0.6509, 0.6983]"
+multi,legacy_xception,5000,accuracy,0.7935,0.7809,0.8062,"[0.7809, 0.8062]"
+multi,densenet121,5000,macro_f1,0.6741,0.6498,0.6979,"[0.6498, 0.6979]"
+multi,densenet121,5000,accuracy,0.7861,0.7731,0.7988,"[0.7731, 0.7988]"
